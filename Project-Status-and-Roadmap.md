@@ -29,7 +29,7 @@ Consult [Releases](https://github.com/tsc221645/BettaByte/releases) for subseque
 | 3. Aquarium | Eight plant forms and controllable sway | Broader environment work: particles, bubbles, currents, rocks and obstacle behavior |
 | 4. Customization | Live settings, JSON validation, profiles, varieties, palettes and clocks | Further usability and environment controls |
 | 5. Performance | FPS/render-resolution controls, wallpaper frame cap and minimized pause | Profiling, measured budgets, quality/power profiles and benchmark reports |
-| 6. Platform integration | Windows SCR/preview, Lively mode and multi-monitor windows | Lively acceptance tests, display edge cases and selected Linux adapters |
+| 6. Platform integration | Windows SCR/preview, Lively mode and multi-monitor windows; maintainer-confirmed Lively workflow | Broader host/display coverage and selected Linux adapters |
 | 7. Distribution | Local Windows packages and CI artifact generation | First published release, clean-machine acceptance, signing strategy and update planning |
 
 The roadmap describes work areas, not promised dates or a claim that every phase
@@ -43,6 +43,11 @@ The merged PR's Windows, Ubuntu, quality and sanitizer checks passed. Two 1920x1
 monitors were exercised for independent placement, screen saver exit/cleanup and
 a single 3840x1080 extended canvas with repeated F11 transitions.
 
+On December 11, 2026, the maintainer reported successful application installation,
+Lively wallpaper import, configuration, and reapplication on their existing Windows
+computer. This confirms the user workflow on that setup; it does not establish
+clean-machine, uninstall, or mixed-display coverage, nor identify the exact package build.
+
 The advisory review found two matches in raylib 5.5's external font code. Bundled
 release builds exclude the unused affected features; the upstream base version
 has not been upgraded. See the
@@ -50,7 +55,7 @@ has not been upgraded. See the
 
 ## Before a public release
 
-1. Validate the wallpaper inside the compatible Lively installer edition.
+1. Expand Lively validation to other environments and host pause behavior.
 2. Test mixed DPI/resolutions, alternate layouts and monitor unplug/reconnect.
 3. Check interactive Windows Screen Saver Settings and clean-machine registration.
 4. Verify installer installation/removal and portable startup on a clean Windows machine.

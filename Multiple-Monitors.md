@@ -68,4 +68,6 @@ Do not add `--monitor` to a Lively wallpaper command.
 window. See [Screen saver](Screen-Saver) for profiles, input exit and registration.
 
 Two 1920x1080 displays have been checked locally for placement, spanning and exit.
-Mixed DPI/resolutions, monitor hotplug and Lively embedding remain acceptance checks.
+The maintainer also confirmed the Lively configuration/reapplication workflow on
+their computer. Mixed DPI/resolutions, monitor hotplug and other host/display
+configurations remain acceptance checks.

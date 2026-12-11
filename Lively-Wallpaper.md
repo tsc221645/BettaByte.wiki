@@ -74,8 +74,10 @@ If you see **`Program wallpaper on MSIX package not allowed`** or
 GitHub `.exe` installer edition. Reimport the Lively ZIP there.
 
 Wallpaper rendering is capped at 30 FPS and pauses while minimized. It keeps
-animating without focus. Host-specific pause rules and Lively integration still
-need acceptance testing; automatic pause behind fullscreen games is not promised.
+animating without focus. The maintainer reported successful import, configuration,
+and reapplication on their Windows computer on December 11, 2026. Host-specific
+pause rules and other display configurations still need testing; automatic pause
+behind fullscreen games is not promised.
 
 See [Troubleshooting](Troubleshooting) and the
 [upstream application wallpaper guide](https://github.com/lively-community/lively/wiki/Application-Wallpaper).
